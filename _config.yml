@@ -314,8 +314,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Rubaiat]
+  first_name: [Sajratul Yakin, Sajratul Y., Sajratul, Yakin, S. Y., Y.]
 
   style: apa
   locale: en
